@@ -24,8 +24,20 @@ h1, h2 {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding: 20px;
+    padding: 10px;
     border: 2px solid black;
-    min-width: 400px;
-    max-width: 400px;
+    min-width: 300px;
+    max-width: 300px;
+}
+@media (max-width: 1023px) {
+    #game_examples_container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        justify-items: center;
+    }
+}
+@media (max-width: 767px) {
+    #game_examples_container {
+        grid-template-columns: 1fr;
+    }
 }
