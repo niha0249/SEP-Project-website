@@ -1,0 +1,112 @@
+/* banner image */
+.banner{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block; 
+    padding-bottom: 10px;
+}
+
+/* content page  */
+.content {
+    max-width: 63rem;
+    width: 90%;
+    margin: 0 auto;
+}
+
+/* title and tags next to it */
+.game-title {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.tag {
+    border: thin solid black;
+    border-radius: 0.75rem;
+    padding: 0.2rem 1rem;
+    font-size: 0.8rem;
+}
+
+/* image left attr right */
+.game-overview {
+    display: flex;
+    gap: 1.2rem;
+    margin-top: 1rem;
+}
+
+.game-images,
+.attributes {
+    flex: 1;
+}
+
+.main-image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+}
+
+.thumbnails {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.thumbnails img {
+    flex: 1;
+    min-width: 0;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+/* tables for attr and loan history */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: thin solid black;
+    padding: 1em;
+    text-align: left;
+}
+
+.attributes {
+    align-self: flex-start;
+}
+
+.attributes th {
+    font-weight: normal;
+    width: 50%;
+}
+
+/* image above table no thumbnails */
+@media (max-width: 1023px) {
+    .game-overview {
+        flex-direction: column;
+    }
+
+    .thumbnails {
+        display: none;
+    }
+}
+
+/* content wider, tables tighter*/
+@media (max-width: 767px) {
+    .content {
+        width: 95%;
+    }
+
+    .main-image {
+        aspect-ratio: 4 / 3;
+    }
+
+    th,
+    td {
+        padding: 0.4em;
+    }
+}
