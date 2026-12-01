@@ -67,3 +67,81 @@ main h1{
     color: #0066cc;
     text-decoration: underline;
 }
+
+.footer{
+    text-align:center;
+    padding: 20px;
+}
+
+.back-to-top {
+    text-align: end;
+    margin: 20px 0;
+}
+
+.back-to-top a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.back-to-top a:hover {
+    color: #0066cc;
+    text-decoration: underline;
+}
+
+
+/*Tablet breakpoint*/
+@media (max-width: 768px) {
+    .team{
+        gap: 20px;
+    }
+    .card{
+        width: 200px;
+        padding: 15px;
+    }
+    .card img{
+        width: 90px;
+        height: 90px;
+    }
+    .footer{
+        padding: 15px;
+    }
+    .back-to-top {
+        margin: 15px 0;
+        text-align: center;
+    }
+}
+
+/*Mobile breakpoint*/
+@media (max-width: 600px) {
+    body{
+        text-align: center;
+    }
+    .team {
+        gap: 20px;
+        padding: 15px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .banner {
+        height: 120px;
+    }
+
+    main h1 {
+        font-size: 1.6rem;
+    }
+
+    .intro {
+        padding: 0 15px;
+    }
+    .footer {
+        padding: 10px;
+    }
+    .back-to-top {
+        margin: 10px 0;
+        text-align: center;
+    }
+}
