@@ -1,0 +1,110 @@
+/* banner image */
+.banner{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block; 
+    padding-bottom: 10px;
+}
+
+/* content page */
+.content {
+    max-width: 63rem;
+    width: 90%;
+    margin: 0 auto;
+}
+
+/* image left, description right */
+.intro {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin: 1.5rem 0;
+}
+
+.intro_image {
+    width: 40%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+.intro_text {
+    flex: 1;
+}
+
+.intro_text h2 {
+    text-align: left;
+}
+
+.button {
+    display: inline-block;
+    padding: 0.5em 1em;
+    border: thin solid black;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    color: black;
+}
+
+/* card things, only 3 for now in a row */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.2rem;
+}
+
+.card {
+    flex: 1 1 28%;
+    border: thin solid black;
+    padding: 1rem;
+    box-sizing: border-box;
+}
+
+.card img {
+    display: block;
+    width: 40%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    margin: 0 auto;
+}
+
+.card h3 {
+    border-bottom: thin solid black;
+    padding-bottom: 0.2em;
+}
+
+/* image above text, cards 2 + 1 */
+@media (max-width: 1023px) {
+    .intro {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .intro_image {
+        width: 100%;
+        aspect-ratio: 21 / 9;
+    }
+
+    .card {
+        flex: 0 1 calc(50% - 0.625rem);
+    }
+}
+
+/* one card per row */
+@media (max-width: 767px) {
+    .content {
+        width: 95%;
+    }
+
+    .intro_text {
+        text-align: center;
+    }
+
+    .intro_text h2 {
+        text-align: center;
+    }
+
+    .card {
+        flex-basis: 100%;
+    }
+}
