@@ -61,6 +61,15 @@ h1, h2 {
     text-decoration: underline;
 }
 
+#game_examples_container div:hover, #project_info_container div:hover {
+    transform: translateY(-3px);
+}
+#game_examples_container div, #project_info_container div {
+    transition: transform 0.05s ease-in;;
+}
+.project_information_questions a {
+    text-decoration: none;
+}
 
 @media (max-width: 1023px) {
     #game_examples_container {
