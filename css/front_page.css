@@ -39,10 +39,16 @@
 .button {
     display: inline-block;
     padding: 0.5em 1em;
-    border: thin solid black;
+    border: thin solid #56494C;
     border-radius: 0.5rem;
     text-decoration: none;
-    color: black;
+    color: #C2D3CD;
+    background-color: #56494C;
+}
+
+.button:hover {
+    color: #56494C;
+    background-color: #AFBFC0;
 }
 
 /* card things, only 3 for now in a row */
@@ -55,7 +61,8 @@
 
 .card {
     flex: 1 1 28%;
-    border: thin solid black;
+    border: thin solid #847E89;
+    background-color: #AFBFC0;
     padding: 1rem;
     box-sizing: border-box;
 }
@@ -69,7 +76,7 @@
 }
 
 .card h3 {
-    border-bottom: thin solid black;
+    border-bottom: thin solid #847E89;
     padding-bottom: 0.2em;
 }
 /* footer */
@@ -77,9 +84,9 @@
     text-align: center;
     padding: 20px 15px;
     margin-top: 40px;
-    border-top: 1px solid #ddd;
+    border-top: 1px solid #847E89;
     font-size: 0.9rem;
-    color: #555;
+    color: #56494C; 
 }
 
 .footer-text p {

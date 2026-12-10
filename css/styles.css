@@ -1,4 +1,12 @@
 /*css for the following websites: game examples and project information*/
+
+/* Color pallete: 
+
+#C2D3CD - page background, nav text
+#AFBFC0 - cards, tables
+#847E89 - borders, lines
+#56494C - text, nav bar, buttons */
+
 .banner{
     width: 100%;
     height: 200px;
@@ -29,7 +37,8 @@ h1, h2 {
     justify-content: center;
     align-items: center;
     padding: 10px;
-    border: 2px solid black;
+    border: 2px solid #847E89;
+    background-color: #AFBFC0;
     min-width: 300px;
     max-width: 300px;
 }
@@ -43,9 +52,9 @@ h1, h2 {
     text-align: center;
     padding: 20px 15px;
     margin-top: 40px;
-    border-top: 1px solid #ddd;
+    border-top: 1px solid #847E89;
     font-size: 0.9rem;
-    color: #555;
+    color: #56494C;
 }
 
 .footer-text p {
@@ -69,6 +78,7 @@ h1, h2 {
 }
 .project_information_questions a {
     text-decoration: none;
+    /* color: #56494C; */
 }
 
 @media (max-width: 1023px) {
