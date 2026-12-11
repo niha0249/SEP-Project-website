@@ -30,7 +30,7 @@
 
             <!-- game title and tags -->
         <div class="game-title">
-            <h1>Game Name</h1>
+            <h1 id="gameName">Game Name</h1>
             <span class="tag">placeholder</span>
             <span class="tag">placeholder</span>
         </div>
@@ -50,36 +50,37 @@
         <table class="attributes">
             <tr>
             <th scope="row">Players</th>
-            <td>2-4</td>
+            <td id="players"></td>
             </tr>
             <tr>
             <th scope="row">Playing time</th>
-            <td>60 min</td>
+            <td id="playingTime"></td>
             </tr>
             <tr>
             <th scope="row">Release date</th>
-            <td>dd.mm.yyyy</td>
+            <td id="releaseDate"></td>
             </tr>
             <tr>
-            <th scope="row">Number of pieces</th>
-            <td>120</td>
+            <th scope="row">Status</th>
+            <td id="status"></td>
             </tr>
             <tr>
             <th scope="row">Parts missing</th>
-            <td>no</td>
+            <td id="partsMissing"></td>
             </tr>
             <tr>
             <th scope="row">Shelf location</th>
-            <td>A-3</td>
+            <td id="shelfLocation"></td>
             </tr>
             <tr>
             <th scope="row">Times lent out</th>
-            <td>12</td>
+            <td id="timesLent"></td>
             </tr>
         </table>
         </section>
 
         <!-- description -->
+         <!-- description section kinda doesnt work if tghese are not hand picked examples~wojtek
         <section>
         <h2>About this game</h2>
         <p>
@@ -88,7 +89,7 @@
             quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
         </p>
         </section>
-
+        -->
         <!-- loan history -->
         <section>
         <h2>Loan history</h2>
@@ -99,15 +100,7 @@
                 <th scope="col">Returned</th>
             </tr>
             </thead>
-            <tbody>
-            <tr>
-                <td>dd.mm.yyyy hh:mm</td>
-                <td>dd.mm.yyyy hh:mm</td>
-            </tr>
-            <tr>
-                <td>dd.mm.yyyy hh:mm</td>
-                <td>not returned yet</td>
-            </tr>
+            <tbody id="loanTableBody">
             </tbody>
         </table>
         </section>
@@ -118,5 +111,5 @@
     <p><strong>&copy; 2026 Board-Game Management &middot; SEP Project</strong></p>
     <a href="#top">Back to top</a>
   </footer>
-
+<script src="js/script.js"></script>
 </body>

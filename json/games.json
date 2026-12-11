@@ -1,0 +1,116 @@
+{
+  "games": [
+    {
+      "noOfDecks": 45,
+      "gameInfo": {
+        "minPlayers": 2,
+        "maxPlayers": 4,
+        "releaseDate": {
+          "day": 29,
+          "month": 11,
+          "year": 2026,
+          "hour": 0,
+          "minutes": 0
+        },
+        "playingTime": 90,
+        "name": "mon"
+      },
+      "additionDate": {
+        "day": 10,
+        "month": 12,
+        "year": 2026,
+        "hour": 0,
+        "minutes": 0
+      },
+      "status": "Available",
+      "shelfLocation": "A-10",
+      "partsMissing": false,
+      "loanPeriodList": {
+        "loanPeriods": [
+          {
+            "begin": {
+              "day": 11,
+              "month": 12,
+              "year": 2026,
+              "hour": 11,
+              "minutes": 58
+            },
+            "end": {
+              "day": 11,
+              "month": 12,
+              "year": 2026,
+              "hour": 11,
+              "minutes": 59
+            }
+          },
+          {
+            "begin": {
+              "day": 11,
+              "month": 12,
+              "year": 2026,
+              "hour": 12,
+              "minutes": 59
+            },
+            "end": {
+              "day": 11,
+              "month": 12,
+              "year": 2026,
+              "hour": 13,
+              "minutes": 59
+            }
+          }
+        ]
+      },
+      "class-type": "CardGame"
+    },
+    {
+      "otherNotes": "help",
+      "gameInfo": {
+        "minPlayers": 6,
+        "maxPlayers": 7,
+        "releaseDate": {
+          "day": 14,
+          "month": 12,
+          "year": 2015,
+          "hour": 0,
+          "minutes": 0
+        },
+        "playingTime": 400,
+        "name": "help me"
+      },
+      "additionDate": {
+        "day": 11,
+        "month": 12,
+        "year": 2026,
+        "hour": 0,
+        "minutes": 0
+      },
+      "status": "In Use",
+      "shelfLocation": "C-09",
+      "partsMissing": false,
+      "loanPeriodList": {
+        "loanPeriods": [
+          {
+            "begin": {
+              "day": 11,
+              "month": 12,
+              "year": 2026,
+              "hour": 11,
+              "minutes": 58
+            }
+          },
+          {
+            "begin": {
+              "day": 11,
+              "month": 12,
+              "year": 2026,
+              "hour": 11,
+              "minutes": 58
+            }
+          }
+        ]
+      },
+      "class-type": "OtherGame"
+    }
+  ]
+}
