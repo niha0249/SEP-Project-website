@@ -29,34 +29,34 @@
         "loanPeriods": [
           {
             "begin": {
-              "day": 11,
+              "day": 12,
               "month": 12,
               "year": 2026,
-              "hour": 11,
-              "minutes": 58
+              "hour": 18,
+              "minutes": 59
             },
             "end": {
-              "day": 11,
+              "day": 12,
               "month": 12,
               "year": 2026,
-              "hour": 11,
-              "minutes": 59
+              "hour": 19,
+              "minutes": 0
             }
           },
           {
             "begin": {
-              "day": 11,
+              "day": 12,
               "month": 12,
               "year": 2026,
-              "hour": 12,
-              "minutes": 59
+              "hour": 19,
+              "minutes": 0
             },
             "end": {
-              "day": 11,
+              "day": 12,
               "month": 12,
               "year": 2026,
-              "hour": 13,
-              "minutes": 59
+              "hour": 19,
+              "minutes": 0
             }
           }
         ]
@@ -64,51 +64,149 @@
       "class-type": "CardGame"
     },
     {
-      "otherNotes": "help",
+      "noOfDice": 123,
       "gameInfo": {
-        "minPlayers": 6,
-        "maxPlayers": 7,
+        "minPlayers": 2,
+        "maxPlayers": 9,
         "releaseDate": {
-          "day": 14,
-          "month": 12,
-          "year": 2015,
+          "day": 30,
+          "month": 11,
+          "year": 2026,
           "hour": 0,
           "minutes": 0
         },
-        "playingTime": 400,
-        "name": "help me"
+        "playingTime": 120,
+        "name": "game2"
       },
       "additionDate": {
-        "day": 11,
+        "day": 12,
         "month": 12,
         "year": 2026,
         "hour": 0,
         "minutes": 0
       },
       "status": "In Use",
-      "shelfLocation": "C-09",
+      "shelfLocation": "A-6",
       "partsMissing": false,
       "loanPeriodList": {
         "loanPeriods": [
           {
             "begin": {
-              "day": 11,
+              "day": 12,
               "month": 12,
               "year": 2026,
-              "hour": 11,
-              "minutes": 58
-            }
-          },
-          {
-            "begin": {
-              "day": 11,
-              "month": 12,
-              "year": 2026,
-              "hour": 11,
-              "minutes": 58
+              "hour": 19,
+              "minutes": 0
             }
           }
         ]
+      },
+      "class-type": "BoardGame"
+    },
+    {
+      "otherNotes": "Othernotesw/e",
+      "gameInfo": {
+        "minPlayers": 6,
+        "maxPlayers": 7,
+        "releaseDate": {
+          "day": 1,
+          "month": 12,
+          "year": 2026,
+          "hour": 0,
+          "minutes": 0
+        },
+        "playingTime": 10,
+        "name": "game3"
+      },
+      "additionDate": {
+        "day": 12,
+        "month": 12,
+        "year": 2026,
+        "hour": 0,
+        "minutes": 0
+      },
+      "status": "Available",
+      "shelfLocation": "B-5",
+      "partsMissing": false,
+      "loanPeriodList": {
+        "loanPeriods": [
+          {
+            "begin": {
+              "day": 12,
+              "month": 12,
+              "year": 2026,
+              "hour": 19,
+              "minutes": 0
+            },
+            "end": {
+              "day": 12,
+              "month": 12,
+              "year": 2026,
+              "hour": 19,
+              "minutes": 0
+            }
+          }
+        ]
+      },
+      "class-type": "OtherGame"
+    },
+    {
+      "noOfDice": 23,
+      "gameInfo": {
+        "minPlayers": 1,
+        "maxPlayers": 10,
+        "releaseDate": {
+          "day": 30,
+          "month": 11,
+          "year": 2026,
+          "hour": 0,
+          "minutes": 0
+        },
+        "playingTime": 32,
+        "name": "game4"
+      },
+      "additionDate": {
+        "day": 12,
+        "month": 12,
+        "year": 2026,
+        "hour": 0,
+        "minutes": 0
+      },
+      "status": "Available",
+      "shelfLocation": "A-0",
+      "partsMissing": false,
+      "loanPeriodList": {
+        "loanPeriods": []
+      },
+      "class-type": "BoardGame"
+    },
+    {
+      "otherNotes": "other game i guess",
+      "gameInfo": {
+        "minPlayers": 4,
+        "maxPlayers": 5,
+        "releaseDate": {
+          "day": 9,
+          "month": 12,
+          "year": 2026,
+          "hour": 0,
+          "minutes": 0
+        },
+        "playingTime": 432,
+        "name": "game5"
+      },
+      "additionDate": {
+        "day": 12,
+        "month": 12,
+        "year": 2026,
+        "hour": 0,
+        "minutes": 0
+      },
+      "status": "Damaged",
+      "shelfLocation": "Z-9",
+      "partsMissing": false,
+      "loanPeriodList": {
+        "loanPeriods": []
       },
       "class-type": "OtherGame"
     }

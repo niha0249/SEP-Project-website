@@ -3,7 +3,8 @@ let gameIndex = 0;
 fetch('json/games.json')
     .then(response => response.json())
     .then(data => {
-        gameIndex = randomIntFrom(data.games[gameIndex].loanPeriodList.loanPeriods.length);
+        gameIndex = randomIntFrom(data.games.length);
+        // gameIndex = 2;
         document.getElementById("gameName").innerHTML = data.games[gameIndex].gameInfo.name;
         document.getElementById("players").innerHTML = data.games[gameIndex].gameInfo.minPlayers + " - " + data.games[gameIndex].gameInfo.maxPlayers;
         document.getElementById("playingTime").innerHTML = data.games[gameIndex].gameInfo.playingTime + " min";
@@ -20,6 +21,25 @@ fetch('json/games.json')
         }
         document.getElementById("shelfLocation").innerHTML = data.games[gameIndex].shelfLocation;
         document.getElementById("timesLent").innerHTML = data.games[gameIndex].loanPeriodList.loanPeriods.length;
+        
+        if(data.games[gameIndex]["class-type"] == "CardGame")
+        {
+            document.getElementById("specialField").innerHTML = data.games[gameIndex].noOfDecks + " decks";
+            document.getElementById("specialFieldLabel").innerHTML = "Number of decks";
+            document.getElementById("gameType").innerHTML = "Card Game";
+        }
+        else if(data.games[gameIndex]["class-type"] == "OtherGame")
+        {
+            document.getElementById("specialField").innerHTML = data.games[gameIndex].otherNotes;
+            document.getElementById("specialFieldLabel").innerHTML = "Other Notes"; 
+            document.getElementById("gameType").innerHTML = "Other Game";
+        }
+        else if(data.games[gameIndex]["class-type"] == "BoardGame")
+        {
+            document.getElementById("specialField").innerHTML = data.games[gameIndex].noOfDice + " dice";
+            document.getElementById("specialFieldLabel").innerHTML = "Number of dice";
+            document.getElementById("gameType").innerHTML = "Board Game";
+        }
 
         for(let i=0; i<data.games[gameIndex].loanPeriodList.loanPeriods.length; i++)
         {
