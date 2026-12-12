@@ -65,6 +65,8 @@
     background-color: #AFBFC0;
     padding: 1rem;
     box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
 }
 
 .card img {
@@ -79,6 +81,12 @@
     border-bottom: thin solid #847E89;
     padding-bottom: 0.2em;
 }
+
+.card .button {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
 /* footer */
 .footer-text {
     text-align: center;

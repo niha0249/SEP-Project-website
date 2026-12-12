@@ -81,11 +81,69 @@ h1, h2 {
     /* color: #56494C; */
 }
 
+.button {
+    display: inline-block;
+    padding: 0.5em 1em;
+    border: thin solid #56494C;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    color: #C2D3CD;
+    background-color: #56494C;
+}
+
+.button:hover {
+    color: #56494C;
+    background-color: #AFBFC0;
+}
+
+
+/* css for the cards in the js file */
+#game_examples_container {
+    align-items: center;
+}
+
+#game_examples_container .game_images {
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+}
+
+.example .button {
+    margin-top: auto;
+}
+
+.card_tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+    margin: 0;
+}
+
+.card_tag {
+    background-color: #56494C;
+    color: #C2D3CD;
+    border-radius: 0.7rem;
+    padding: 0.2rem 0.5rem;
+    font-size: 0.8rem;
+}
+
+.card_info {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0;
+    text-align: center;
+}
+
+
+
 @media (max-width: 1023px) {
     #game_examples_container {
         display: grid;
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: auto auto;
         justify-items: center;
+        justify-content: center;
+        gap: 1rem;
     }
     #project_info_container {
         display: grid;

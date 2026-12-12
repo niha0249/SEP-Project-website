@@ -1,9 +1,82 @@
 let gameIndex = 0;
 
+// number of games to show on games page
+const number_of_games = 5;
+
+// one picture per game type as we dont store pictures in the java app where we export the json from
+const images = {
+    BoardGame: "images/board_game.jpg",
+    CardGame: "images/card_game.jpg",
+    OtherGame: "images/other_game.jpg"
+}
+
+// game types to show on the games page
+const gameTypes = {
+    BoardGame: "Board Game",
+    CardGame: "Card Game",
+    OtherGame: "Other Game"
+}
+
+// fetch json for the games page and game details + change fields based on the game type 
 fetch('json/games.json')
     .then(response => response.json())
     .then(data => {
-        gameIndex = randomIntFrom(data.games.length);
+
+        // check if games or game details page
+        if(document.getElementById("game_examples_container"))
+        {
+            showGames(data);
+        }
+        if(document.getElementById("gameName"))
+        {
+            showGameDetails(data);
+        }
+    })
+    .catch(error => console.error('Error fetching JSON:', error));
+
+
+// game page
+function showGames(data) 
+{
+    let container = document.getElementById("game_examples_container");
+
+    for(let i=0; i< data.games.length && i<number_of_games; i++)
+    {
+        let game = data.games[i];
+        let gameType = game["class-type"];
+
+        let card = document.createElement("div");
+        card.className = "example";
+        card.innerHTML = 
+            '<img class = "game_images" src = "' + images[gameType] + '" alt = "' + gameTypes[gameType] + '">' + "<h2>" + game.gameInfo.name + "</h2>" + '<p class="card_tags">' + '<span class = "card_tag">' + gameTypes[gameType] + "</span>" + '<span class = "card_tag">' + game.status + "</span>" + "</p>" + '<ul class = "card_info">' + 
+                "<li>Players: " + game.gameInfo.minPlayers + " - " + game.gameInfo.maxPlayers + "</li>" + "<li>Playing Time: " + game.gameInfo.playingTime + " min</li>" + 
+                "<li>Shelf: " + game.shelfLocation + "</li>" +
+            "</ul>" + 
+            '<a class = "button" href = "game_details.html?index=' + i + '">View Details</a>';
+        
+        container.appendChild(card);
+    }
+
+}
+
+// game details page -> if a game is chosen from game show details about that one, othwerwise show the deets of a random game
+
+function showGameDetails(data)
+{
+        
+        let params = new URLSearchParams(window.location.search);
+        let chosen = params.get("index");
+
+        if(chosen != null && chosen >= 0 && chosen < data.games.length)
+        {
+            gameIndex = Number(chosen);
+        }
+        else
+        {
+            gameIndex = randomIntFrom(data.games.length);
+        }
+    
+        // gameIndex = randomIntFrom(data.games.length);
         // gameIndex = 2;
         document.getElementById("gameName").innerHTML = data.games[gameIndex].gameInfo.name;
         document.getElementById("players").innerHTML = data.games[gameIndex].gameInfo.minPlayers + " - " + data.games[gameIndex].gameInfo.maxPlayers;
@@ -72,9 +145,9 @@ fetch('json/games.json')
             }
             document.getElementById("loanTableBody").innerHTML += dateString;
         }
-    })
-    .catch(error => console.error('Error fetching JSON:', error));
+}
 
+        
 function randomIntFrom(upperBound) {
     return Math.floor(Math.random()*(upperBound));
 }
