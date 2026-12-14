@@ -17,6 +17,8 @@ const gameTypes = {
     OtherGame: "Other Game"
 }
 
+
+
 // fetch json for the games page and game details + change fields based on the game type 
 fetch('json/games.json')
     .then(response => response.json())
@@ -116,6 +118,15 @@ function showGameDetails(data)
 
         for(let i=0; i<data.games[gameIndex].loanPeriodList.loanPeriods.length; i++)
         {
+
+            if(data.games[gameIndex].loanPeriodList.loanPeriods[i].begin.minutes < 10){
+                data.games[gameIndex].loanPeriodList.loanPeriods[i].begin.minutes = "0" + data.games[gameIndex].loanPeriodList.loanPeriods[i].begin.minutes;   
+            }
+
+            if(data.games[gameIndex].loanPeriodList.loanPeriods[i].end.minutes < 10){
+                data.games[gameIndex].loanPeriodList.loanPeriods[i].end.minutes = "0" + data.games[gameIndex].loanPeriodList.loanPeriods[i].end.minutes;   
+            }
+
             let dateString = "";
              dateString+= 
             "<tr>"
