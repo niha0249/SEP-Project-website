@@ -17,8 +17,6 @@ const gameTypes = {
     OtherGame: "Other Game"
 }
 
-
-
 // fetch json for the games page and game details + change fields based on the game type 
 fetch('json/games.json')
     .then(response => response.json())
@@ -47,7 +45,7 @@ function showGames(data)
         let game = data.games[i];
         let gameType = game["class-type"];
 
-        let card = document.createElement("div");
+        let card = document.createElement("article");
         card.className = "example";
         card.innerHTML = 
             '<img class = "game_images" src = "' + images[gameType] + '" alt = "' + gameTypes[gameType] + '">' + "<h2>" + game.gameInfo.name + "</h2>" + '<p class="card_tags">' + '<span class = "card_tag">' + gameTypes[gameType] + "</span>" + '<span class = "card_tag">' + game.status + "</span>" + "</p>" + '<ul class = "card_info">' + 
@@ -118,15 +116,6 @@ function showGameDetails(data)
 
         for(let i=0; i<data.games[gameIndex].loanPeriodList.loanPeriods.length; i++)
         {
-
-            if(data.games[gameIndex].loanPeriodList.loanPeriods[i].begin.minutes < 10){
-                data.games[gameIndex].loanPeriodList.loanPeriods[i].begin.minutes = "0" + data.games[gameIndex].loanPeriodList.loanPeriods[i].begin.minutes;   
-            }
-
-            if(data.games[gameIndex].loanPeriodList.loanPeriods[i].end.minutes < 10){
-                data.games[gameIndex].loanPeriodList.loanPeriods[i].end.minutes = "0" + data.games[gameIndex].loanPeriodList.loanPeriods[i].end.minutes;   
-            }
-
             let dateString = "";
              dateString+= 
             "<tr>"

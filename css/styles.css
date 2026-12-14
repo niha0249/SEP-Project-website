@@ -1,11 +1,3 @@
-/*css for the following websites: game examples and project information*/
-
-/* Color pallete: 
-
-#C2D3CD - page background, nav text
-#AFBFC0 - cards, tables
-#847E89 - borders, lines
-#56494C - text, nav bar, buttons */
 
 .banner{
     width: 100%;
@@ -70,10 +62,10 @@ h1, h2 {
     text-decoration: underline;
 }
 
-#game_examples_container div:hover, #project_info_container div:hover {
+#game_examples_container article:hover, #project_info_container section:hover {
     transform: translateY(-3px);
 }
-#game_examples_container div, #project_info_container div {
+#game_examples_container article, #project_info_container section {
     transition: transform 0.05s ease-in;;
 }
 .project_information_questions a {
