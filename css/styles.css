@@ -6,13 +6,6 @@
 #AFBFC0 - cards, tables
 #847E89 - borders, lines
 #56494C - text, nav bar, buttons */
-.banner{
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
-    display: block; 
-    padding-bottom: 10px;
-}
 h1, h2 {
     text-align: center;
 }
@@ -47,27 +40,7 @@ h1, h2 {
     flex-direction: column;
     text-align: center;
 }
-.footer-text {
-    text-align: center;
-    padding: 20px 15px;
-    margin-top: 40px;
-    border-top: 1px solid #847E89;
-    font-size: 0.9rem;
-    color: #56494C;
-}
 
-.footer-text p {
-    margin: 0 0 8px;
-}
-
-.footer-text a {
-    color: inherit;
-    text-decoration: none;
-}
-
-.footer-text a:hover {
-    text-decoration: underline;
-}
 
 #game_examples_container article:hover, #project_info_container section:hover {
     transform: translateY(-3px);
