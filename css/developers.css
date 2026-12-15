@@ -1,10 +1,6 @@
 *{
     box-sizing: border-box;
 }
-body{
-    margin: 0;
-    font-family: Arial, Helvetica, sans-serif;
-}
 
 main h1{
     text-align: center;
@@ -19,7 +15,7 @@ main h1{
     margin: 0 auto;
     padding: 20px;
 }
-
+/* styling personal cards */
 .card{
   width: 240px;
     border: 2px solid #847E89;
@@ -64,7 +60,7 @@ main h1{
 
 
 
-/*Tablet breakpoint*/
+/*Tablet breakpoint, making card size smaller */
 @media (min-width: 768px) and (max-width: 1023px) {
     .team{
         gap: 20px;
@@ -94,6 +90,9 @@ main h1{
     .team {
         gap: 20px;
         padding: 15px;
+        display: grid;
+        grid-template-columns: 1fr;
+        justify-items: center;
     }
 
     .card {

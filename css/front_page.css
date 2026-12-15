@@ -1,5 +1,4 @@
-
-/* content page */
+/* content page (main container) */
 .content {
     max-width: 63rem;
     width: 90%;
@@ -27,7 +26,7 @@
 .intro_text h2 {
     text-align: left;
 }
-
+/* styling buttons for moving in-between pages */
 .button {
     display: inline-block;
     padding: 0.5em 1em;
@@ -43,7 +42,7 @@
     background-color: #AFBFC0;
 }
 
-/* card things, only 3 for now in a row */
+/* cards  */
 .cards {
     display: flex;
     flex-wrap: wrap;
