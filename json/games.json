@@ -1,101 +1,228 @@
 {
   "games": [
     {
-      "noOfDecks": 45,
+      "noOfDice": 2,
       "gameInfo": {
-        "minPlayers": 2,
+        "minPlayers": 3,
         "maxPlayers": 4,
         "releaseDate": {
-          "day": 29,
-          "month": 11,
-          "year": 2026,
+          "day": 1,
+          "month": 10,
+          "year": 1995,
           "hour": 0,
           "minutes": 0
         },
         "playingTime": 90,
-        "name": "mon"
+        "name": "Catan"
       },
       "additionDate": {
-        "day": 10,
-        "month": 12,
+        "day": 12,
+        "month": 1,
         "year": 2026,
         "hour": 0,
         "minutes": 0
       },
       "status": "Available",
-      "shelfLocation": "A-10",
+      "shelfLocation": "A-1",
       "partsMissing": false,
       "loanPeriodList": {
         "loanPeriods": [
           {
             "begin": {
-              "day": 12,
-              "month": 12,
+              "day": 15,
+              "month": 1,
               "year": 2026,
-              "hour": 18,
-              "minutes": 59
+              "hour": 10,
+              "minutes": 30
             },
             "end": {
-              "day": 12,
-              "month": 12,
+              "day": 25,
+              "month": 1,
               "year": 2026,
-              "hour": 19,
-              "minutes": 0
+              "hour": 12,
+              "minutes": 45
             }
           },
           {
             "begin": {
-              "day": 12,
-              "month": 12,
+              "day": 31,
+              "month": 1,
               "year": 2026,
-              "hour": 19,
-              "minutes": 0
+              "hour": 15,
+              "minutes": 30
             },
             "end": {
-              "day": 12,
-              "month": 12,
+              "day": 7,
+              "month": 2,
               "year": 2026,
-              "hour": 19,
-              "minutes": 0
+              "hour": 17,
+              "minutes": 15
+            }
+          },
+          {
+            "begin": {
+              "day": 8,
+              "month": 2,
+              "year": 2026,
+              "hour": 13,
+              "minutes": 15
+            },
+            "end": {
+              "day": 18,
+              "month": 2,
+              "year": 2026,
+              "hour": 13,
+              "minutes": 45
+            }
+          },
+          {
+            "begin": {
+              "day": 20,
+              "month": 2,
+              "year": 2026,
+              "hour": 17,
+              "minutes": 45
+            },
+            "end": {
+              "day": 1,
+              "month": 3,
+              "year": 2026,
+              "hour": 13,
+              "minutes": 15
             }
           }
         ]
       },
-      "class-type": "CardGame"
+      "class-type": "BoardGame"
     },
     {
-      "noOfDice": 123,
+      "noOfDice": 0,
       "gameInfo": {
         "minPlayers": 2,
-        "maxPlayers": 9,
+        "maxPlayers": 5,
         "releaseDate": {
-          "day": 30,
-          "month": 11,
-          "year": 2026,
+          "day": 1,
+          "month": 3,
+          "year": 2004,
           "hour": 0,
           "minutes": 0
         },
-        "playingTime": 120,
-        "name": "game2"
+        "playingTime": 60,
+        "name": "Ticket to Ride"
       },
       "additionDate": {
         "day": 12,
-        "month": 12,
+        "month": 1,
         "year": 2026,
         "hour": 0,
         "minutes": 0
       },
       "status": "In Use",
-      "shelfLocation": "A-6",
+      "shelfLocation": "A-2",
       "partsMissing": false,
       "loanPeriodList": {
         "loanPeriods": [
           {
             "begin": {
-              "day": 12,
-              "month": 12,
+              "day": 18,
+              "month": 1,
               "year": 2026,
-              "hour": 19,
+              "hour": 17,
+              "minutes": 15
+            },
+            "end": {
+              "day": 30,
+              "month": 1,
+              "year": 2026,
+              "hour": 11,
+              "minutes": 0
+            }
+          },
+          {
+            "begin": {
+              "day": 4,
+              "month": 2,
+              "year": 2026,
+              "hour": 12,
+              "minutes": 0
+            },
+            "end": {
+              "day": 11,
+              "month": 2,
+              "year": 2026,
+              "hour": 16,
+              "minutes": 15
+            }
+          },
+          {
+            "begin": {
+              "day": 12,
+              "month": 2,
+              "year": 2026,
+              "hour": 11,
+              "minutes": 30
+            }
+          }
+        ]
+      },
+      "class-type": "BoardGame"
+    },
+    {
+      "noOfDice": 0,
+      "gameInfo": {
+        "minPlayers": 2,
+        "maxPlayers": 5,
+        "releaseDate": {
+          "day": 1,
+          "month": 6,
+          "year": 2000,
+          "hour": 0,
+          "minutes": 0
+        },
+        "playingTime": 45,
+        "name": "Carcassonne"
+      },
+      "additionDate": {
+        "day": 3,
+        "month": 2,
+        "year": 2026,
+        "hour": 0,
+        "minutes": 0
+      },
+      "status": "Available",
+      "shelfLocation": "A-3",
+      "partsMissing": false,
+      "loanPeriodList": {
+        "loanPeriods": [
+          {
+            "begin": {
+              "day": 9,
+              "month": 2,
+              "year": 2026,
+              "hour": 10,
+              "minutes": 30
+            },
+            "end": {
+              "day": 17,
+              "month": 2,
+              "year": 2026,
+              "hour": 16,
+              "minutes": 45
+            }
+          },
+          {
+            "begin": {
+              "day": 19,
+              "month": 2,
+              "year": 2026,
+              "hour": 12,
+              "minutes": 15
+            },
+            "end": {
+              "day": 1,
+              "month": 3,
+              "year": 2026,
+              "hour": 16,
               "minutes": 0
             }
           }
@@ -104,23 +231,756 @@
       "class-type": "BoardGame"
     },
     {
-      "otherNotes": "Othernotesw/e",
+      "noOfDice": 0,
       "gameInfo": {
-        "minPlayers": 6,
-        "maxPlayers": 7,
+        "minPlayers": 2,
+        "maxPlayers": 4,
         "releaseDate": {
           "day": 1,
-          "month": 12,
-          "year": 2026,
+          "month": 1,
+          "year": 2008,
           "hour": 0,
           "minutes": 0
         },
-        "playingTime": 10,
-        "name": "game3"
+        "playingTime": 45,
+        "name": "Pandemic"
+      },
+      "additionDate": {
+        "day": 3,
+        "month": 2,
+        "year": 2026,
+        "hour": 0,
+        "minutes": 0
+      },
+      "status": "In Use",
+      "shelfLocation": "A-4",
+      "partsMissing": false,
+      "loanPeriodList": {
+        "loanPeriods": [
+          {
+            "begin": {
+              "day": 6,
+              "month": 2,
+              "year": 2026,
+              "hour": 16,
+              "minutes": 45
+            },
+            "end": {
+              "day": 15,
+              "month": 2,
+              "year": 2026,
+              "hour": 15,
+              "minutes": 30
+            }
+          },
+          {
+            "begin": {
+              "day": 17,
+              "month": 2,
+              "year": 2026,
+              "hour": 16,
+              "minutes": 15
+            },
+            "end": {
+              "day": 20,
+              "month": 2,
+              "year": 2026,
+              "hour": 17,
+              "minutes": 30
+            }
+          },
+          {
+            "begin": {
+              "day": 23,
+              "month": 2,
+              "year": 2026,
+              "hour": 11,
+              "minutes": 30
+            },
+            "end": {
+              "day": 28,
+              "month": 2,
+              "year": 2026,
+              "hour": 12,
+              "minutes": 0
+            }
+          },
+          {
+            "begin": {
+              "day": 2,
+              "month": 3,
+              "year": 2026,
+              "hour": 13,
+              "minutes": 15
+            }
+          }
+        ]
+      },
+      "class-type": "BoardGame"
+    },
+    {
+      "noOfDice": 2,
+      "gameInfo": {
+        "minPlayers": 2,
+        "maxPlayers": 8,
+        "releaseDate": {
+          "day": 6,
+          "month": 2,
+          "year": 1935,
+          "hour": 0,
+          "minutes": 0
+        },
+        "playingTime": 180,
+        "name": "Monopoly"
+      },
+      "additionDate": {
+        "day": 18,
+        "month": 3,
+        "year": 2026,
+        "hour": 0,
+        "minutes": 0
+      },
+      "status": "Damaged",
+      "shelfLocation": "A-5",
+      "partsMissing": true,
+      "loanPeriodList": {
+        "loanPeriods": [
+          {
+            "begin": {
+              "day": 24,
+              "month": 3,
+              "year": 2026,
+              "hour": 17,
+              "minutes": 15
+            },
+            "end": {
+              "day": 5,
+              "month": 4,
+              "year": 2026,
+              "hour": 16,
+              "minutes": 0
+            }
+          },
+          {
+            "begin": {
+              "day": 7,
+              "month": 4,
+              "year": 2026,
+              "hour": 10,
+              "minutes": 45
+            },
+            "end": {
+              "day": 9,
+              "month": 4,
+              "year": 2026,
+              "hour": 13,
+              "minutes": 45
+            }
+          }
+        ]
+      },
+      "class-type": "BoardGame"
+    },
+    {
+      "noOfDice": 0,
+      "gameInfo": {
+        "minPlayers": 2,
+        "maxPlayers": 4,
+        "releaseDate": {
+          "day": 16,
+          "month": 12,
+          "year": 1948,
+          "hour": 0,
+          "minutes": 0
+        },
+        "playingTime": 90,
+        "name": "Scrabble"
+      },
+      "additionDate": {
+        "day": 18,
+        "month": 3,
+        "year": 2026,
+        "hour": 0,
+        "minutes": 0
+      },
+      "status": "Available",
+      "shelfLocation": "A-6",
+      "partsMissing": false,
+      "loanPeriodList": {
+        "loanPeriods": [
+          {
+            "begin": {
+              "day": 22,
+              "month": 3,
+              "year": 2026,
+              "hour": 15,
+              "minutes": 0
+            },
+            "end": {
+              "day": 27,
+              "month": 3,
+              "year": 2026,
+              "hour": 11,
+              "minutes": 45
+            }
+          }
+        ]
+      },
+      "class-type": "BoardGame"
+    },
+    {
+      "noOfDice": 1,
+      "gameInfo": {
+        "minPlayers": 2,
+        "maxPlayers": 4,
+        "releaseDate": {
+          "day": 1,
+          "month": 10,
+          "year": 2017,
+          "hour": 0,
+          "minutes": 0
+        },
+        "playingTime": 45,
+        "name": "Azul"
+      },
+      "additionDate": {
+        "day": 7,
+        "month": 5,
+        "year": 2026,
+        "hour": 0,
+        "minutes": 0
+      },
+      "status": "Available",
+      "shelfLocation": "A-7",
+      "partsMissing": false,
+      "loanPeriodList": {
+        "loanPeriods": [
+          {
+            "begin": {
+              "day": 11,
+              "month": 5,
+              "year": 2026,
+              "hour": 13,
+              "minutes": 15
+            },
+            "end": {
+              "day": 17,
+              "month": 5,
+              "year": 2026,
+              "hour": 13,
+              "minutes": 0
+            }
+          },
+          {
+            "begin": {
+              "day": 18,
+              "month": 5,
+              "year": 2026,
+              "hour": 16,
+              "minutes": 30
+            },
+            "end": {
+              "day": 27,
+              "month": 5,
+              "year": 2026,
+              "hour": 12,
+              "minutes": 0
+            }
+          },
+          {
+            "begin": {
+              "day": 29,
+              "month": 5,
+              "year": 2026,
+              "hour": 12,
+              "minutes": 15
+            },
+            "end": {
+              "day": 4,
+              "month": 6,
+              "year": 2026,
+              "hour": 16,
+              "minutes": 0
+            }
+          }
+        ]
+      },
+      "class-type": "BoardGame"
+    },
+    {
+      "noOfDice": 5,
+      "gameInfo": {
+        "minPlayers": 1,
+        "maxPlayers": 5,
+        "releaseDate": {
+          "day": 8,
+          "month": 3,
+          "year": 2019,
+          "hour": 0,
+          "minutes": 0
+        },
+        "playingTime": 70,
+        "name": "Wingspan"
+      },
+      "additionDate": {
+        "day": 22,
+        "month": 6,
+        "year": 2026,
+        "hour": 0,
+        "minutes": 0
+      },
+      "status": "In Use",
+      "shelfLocation": "A-8",
+      "partsMissing": false,
+      "loanPeriodList": {
+        "loanPeriods": [
+          {
+            "begin": {
+              "day": 26,
+              "month": 6,
+              "year": 2026,
+              "hour": 12,
+              "minutes": 30
+            },
+            "end": {
+              "day": 5,
+              "month": 7,
+              "year": 2026,
+              "hour": 12,
+              "minutes": 0
+            }
+          },
+          {
+            "begin": {
+              "day": 6,
+              "month": 7,
+              "year": 2026,
+              "hour": 11,
+              "minutes": 45
+            }
+          }
+        ]
+      },
+      "class-type": "BoardGame"
+    },
+    {
+      "noOfDice": 5,
+      "gameInfo": {
+        "minPlayers": 2,
+        "maxPlayers": 6,
+        "releaseDate": {
+          "day": 1,
+          "month": 1,
+          "year": 1959,
+          "hour": 0,
+          "minutes": 0
+        },
+        "playingTime": 240,
+        "name": "Risk"
+      },
+      "additionDate": {
+        "day": 14,
+        "month": 8,
+        "year": 2026,
+        "hour": 0,
+        "minutes": 0
+      },
+      "status": "Available",
+      "shelfLocation": "A-9",
+      "partsMissing": false,
+      "loanPeriodList": {
+        "loanPeriods": []
+      },
+      "class-type": "BoardGame"
+    },
+    {
+      "noOfDice": 2,
+      "gameInfo": {
+        "minPlayers": 3,
+        "maxPlayers": 6,
+        "releaseDate": {
+          "day": 1,
+          "month": 1,
+          "year": 1949,
+          "hour": 0,
+          "minutes": 0
+        },
+        "playingTime": 45,
+        "name": "Cluedo"
+      },
+      "additionDate": {
+        "day": 2,
+        "month": 9,
+        "year": 2026,
+        "hour": 0,
+        "minutes": 0
+      },
+      "status": "Available",
+      "shelfLocation": "A-10",
+      "partsMissing": true,
+      "loanPeriodList": {
+        "loanPeriods": [
+          {
+            "begin": {
+              "day": 7,
+              "month": 9,
+              "year": 2026,
+              "hour": 12,
+              "minutes": 30
+            },
+            "end": {
+              "day": 19,
+              "month": 9,
+              "year": 2026,
+              "hour": 13,
+              "minutes": 30
+            }
+          }
+        ]
+      },
+      "class-type": "BoardGame"
+    },
+    {
+      "noOfDice": 1,
+      "gameInfo": {
+        "minPlayers": 2,
+        "maxPlayers": 6,
+        "releaseDate": {
+          "day": 15,
+          "month": 12,
+          "year": 1981,
+          "hour": 0,
+          "minutes": 0
+        },
+        "playingTime": 90,
+        "name": "Trivial Pursuit"
+      },
+      "additionDate": {
+        "day": 20,
+        "month": 11,
+        "year": 2026,
+        "hour": 0,
+        "minutes": 0
+      },
+      "status": "Available",
+      "shelfLocation": "A-11",
+      "partsMissing": false,
+      "loanPeriodList": {
+        "loanPeriods": []
+      },
+      "class-type": "BoardGame"
+    },
+    {
+      "noOfDecks": 1,
+      "gameInfo": {
+        "minPlayers": 2,
+        "maxPlayers": 10,
+        "releaseDate": {
+          "day": 1,
+          "month": 1,
+          "year": 1971,
+          "hour": 0,
+          "minutes": 0
+        },
+        "playingTime": 30,
+        "name": "Uno"
       },
       "additionDate": {
         "day": 12,
-        "month": 12,
+        "month": 1,
+        "year": 2026,
+        "hour": 0,
+        "minutes": 0
+      },
+      "status": "Available",
+      "shelfLocation": "B-1",
+      "partsMissing": false,
+      "loanPeriodList": {
+        "loanPeriods": [
+          {
+            "begin": {
+              "day": 17,
+              "month": 1,
+              "year": 2026,
+              "hour": 17,
+              "minutes": 30
+            },
+            "end": {
+              "day": 27,
+              "month": 1,
+              "year": 2026,
+              "hour": 15,
+              "minutes": 30
+            }
+          },
+          {
+            "begin": {
+              "day": 2,
+              "month": 2,
+              "year": 2026,
+              "hour": 10,
+              "minutes": 15
+            },
+            "end": {
+              "day": 15,
+              "month": 2,
+              "year": 2026,
+              "hour": 10,
+              "minutes": 30
+            }
+          },
+          {
+            "begin": {
+              "day": 18,
+              "month": 2,
+              "year": 2026,
+              "hour": 13,
+              "minutes": 15
+            },
+            "end": {
+              "day": 25,
+              "month": 2,
+              "year": 2026,
+              "hour": 15,
+              "minutes": 15
+            }
+          },
+          {
+            "begin": {
+              "day": 2,
+              "month": 3,
+              "year": 2026,
+              "hour": 13,
+              "minutes": 45
+            },
+            "end": {
+              "day": 7,
+              "month": 3,
+              "year": 2026,
+              "hour": 13,
+              "minutes": 45
+            }
+          },
+          {
+            "begin": {
+              "day": 10,
+              "month": 3,
+              "year": 2026,
+              "hour": 17,
+              "minutes": 45
+            },
+            "end": {
+              "day": 21,
+              "month": 3,
+              "year": 2026,
+              "hour": 17,
+              "minutes": 15
+            }
+          }
+        ]
+      },
+      "class-type": "CardGame"
+    },
+    {
+      "noOfDecks": 1,
+      "gameInfo": {
+        "minPlayers": 2,
+        "maxPlayers": 5,
+        "releaseDate": {
+          "day": 1,
+          "month": 5,
+          "year": 2015,
+          "hour": 0,
+          "minutes": 0
+        },
+        "playingTime": 15,
+        "name": "Exploding Kittens"
+      },
+      "additionDate": {
+        "day": 20,
+        "month": 2,
+        "year": 2026,
+        "hour": 0,
+        "minutes": 0
+      },
+      "status": "In Use",
+      "shelfLocation": "B-2",
+      "partsMissing": false,
+      "loanPeriodList": {
+        "loanPeriods": [
+          {
+            "begin": {
+              "day": 23,
+              "month": 2,
+              "year": 2026,
+              "hour": 12,
+              "minutes": 45
+            },
+            "end": {
+              "day": 3,
+              "month": 3,
+              "year": 2026,
+              "hour": 10,
+              "minutes": 15
+            }
+          },
+          {
+            "begin": {
+              "day": 9,
+              "month": 3,
+              "year": 2026,
+              "hour": 12,
+              "minutes": 15
+            },
+            "end": {
+              "day": 13,
+              "month": 3,
+              "year": 2026,
+              "hour": 17,
+              "minutes": 0
+            }
+          },
+          {
+            "begin": {
+              "day": 18,
+              "month": 3,
+              "year": 2026,
+              "hour": 17,
+              "minutes": 15
+            }
+          }
+        ]
+      },
+      "class-type": "CardGame"
+    },
+    {
+      "noOfDecks": 1,
+      "gameInfo": {
+        "minPlayers": 2,
+        "maxPlayers": 5,
+        "releaseDate": {
+          "day": 1,
+          "month": 1,
+          "year": 2013,
+          "hour": 0,
+          "minutes": 0
+        },
+        "playingTime": 15,
+        "name": "Sushi Go!"
+      },
+      "additionDate": {
+        "day": 9,
+        "month": 4,
+        "year": 2026,
+        "hour": 0,
+        "minutes": 0
+      },
+      "status": "Available",
+      "shelfLocation": "B-3",
+      "partsMissing": false,
+      "loanPeriodList": {
+        "loanPeriods": [
+          {
+            "begin": {
+              "day": 12,
+              "month": 4,
+              "year": 2026,
+              "hour": 16,
+              "minutes": 15
+            },
+            "end": {
+              "day": 21,
+              "month": 4,
+              "year": 2026,
+              "hour": 10,
+              "minutes": 15
+            }
+          },
+          {
+            "begin": {
+              "day": 22,
+              "month": 4,
+              "year": 2026,
+              "hour": 17,
+              "minutes": 0
+            },
+            "end": {
+              "day": 27,
+              "month": 4,
+              "year": 2026,
+              "hour": 16,
+              "minutes": 15
+            }
+          }
+        ]
+      },
+      "class-type": "CardGame"
+    },
+    {
+      "noOfDecks": 1,
+      "gameInfo": {
+        "minPlayers": 2,
+        "maxPlayers": 4,
+        "releaseDate": {
+          "day": 1,
+          "month": 1,
+          "year": 2012,
+          "hour": 0,
+          "minutes": 0
+        },
+        "playingTime": 20,
+        "name": "Love Letter"
+      },
+      "additionDate": {
+        "day": 9,
+        "month": 4,
+        "year": 2026,
+        "hour": 0,
+        "minutes": 0
+      },
+      "status": "Damaged",
+      "shelfLocation": "B-4",
+      "partsMissing": true,
+      "loanPeriodList": {
+        "loanPeriods": [
+          {
+            "begin": {
+              "day": 12,
+              "month": 4,
+              "year": 2026,
+              "hour": 17,
+              "minutes": 0
+            },
+            "end": {
+              "day": 25,
+              "month": 4,
+              "year": 2026,
+              "hour": 10,
+              "minutes": 30
+            }
+          }
+        ]
+      },
+      "class-type": "CardGame"
+    },
+    {
+      "noOfDecks": 1,
+      "gameInfo": {
+        "minPlayers": 2,
+        "maxPlayers": 6,
+        "releaseDate": {
+          "day": 1,
+          "month": 1,
+          "year": 2012,
+          "hour": 0,
+          "minutes": 0
+        },
+        "playingTime": 15,
+        "name": "Coup"
+      },
+      "additionDate": {
+        "day": 1,
+        "month": 7,
         "year": 2026,
         "hour": 0,
         "minutes": 0
@@ -132,18 +992,230 @@
         "loanPeriods": [
           {
             "begin": {
-              "day": 12,
-              "month": 12,
+              "day": 3,
+              "month": 7,
               "year": 2026,
-              "hour": 19,
-              "minutes": 0
+              "hour": 12,
+              "minutes": 15
             },
             "end": {
-              "day": 12,
-              "month": 12,
+              "day": 13,
+              "month": 7,
               "year": 2026,
-              "hour": 19,
+              "hour": 17,
+              "minutes": 45
+            }
+          },
+          {
+            "begin": {
+              "day": 19,
+              "month": 7,
+              "year": 2026,
+              "hour": 17,
+              "minutes": 15
+            },
+            "end": {
+              "day": 28,
+              "month": 7,
+              "year": 2026,
+              "hour": 10,
               "minutes": 0
+            }
+          }
+        ]
+      },
+      "class-type": "CardGame"
+    },
+    {
+      "noOfDecks": 1,
+      "gameInfo": {
+        "minPlayers": 2,
+        "maxPlayers": 4,
+        "releaseDate": {
+          "day": 1,
+          "month": 1,
+          "year": 2018,
+          "hour": 0,
+          "minutes": 0
+        },
+        "playingTime": 20,
+        "name": "The Mind"
+      },
+      "additionDate": {
+        "day": 1,
+        "month": 7,
+        "year": 2026,
+        "hour": 0,
+        "minutes": 0
+      },
+      "status": "Available",
+      "shelfLocation": "B-6",
+      "partsMissing": false,
+      "loanPeriodList": {
+        "loanPeriods": []
+      },
+      "class-type": "CardGame"
+    },
+    {
+      "noOfDecks": 1,
+      "gameInfo": {
+        "minPlayers": 2,
+        "maxPlayers": 6,
+        "releaseDate": {
+          "day": 1,
+          "month": 1,
+          "year": 1967,
+          "hour": 0,
+          "minutes": 0
+        },
+        "playingTime": 30,
+        "name": "Skip-Bo"
+      },
+      "additionDate": {
+        "day": 5,
+        "month": 10,
+        "year": 2026,
+        "hour": 0,
+        "minutes": 0
+      },
+      "status": "In Use",
+      "shelfLocation": "B-7",
+      "partsMissing": false,
+      "loanPeriodList": {
+        "loanPeriods": [
+          {
+            "begin": {
+              "day": 6,
+              "month": 10,
+              "year": 2026,
+              "hour": 10,
+              "minutes": 30
+            }
+          }
+        ]
+      },
+      "class-type": "CardGame"
+    },
+    {
+      "noOfDecks": 2,
+      "gameInfo": {
+        "minPlayers": 2,
+        "maxPlayers": 4,
+        "releaseDate": {
+          "day": 1,
+          "month": 10,
+          "year": 2008,
+          "hour": 0,
+          "minutes": 0
+        },
+        "playingTime": 30,
+        "name": "Dominion"
+      },
+      "additionDate": {
+        "day": 5,
+        "month": 10,
+        "year": 2026,
+        "hour": 0,
+        "minutes": 0
+      },
+      "status": "Available",
+      "shelfLocation": "B-8",
+      "partsMissing": false,
+      "loanPeriodList": {
+        "loanPeriods": [
+          {
+            "begin": {
+              "day": 11,
+              "month": 10,
+              "year": 2026,
+              "hour": 13,
+              "minutes": 30
+            },
+            "end": {
+              "day": 20,
+              "month": 10,
+              "year": 2026,
+              "hour": 14,
+              "minutes": 15
+            }
+          }
+        ]
+      },
+      "class-type": "CardGame"
+    },
+    {
+      "otherNotes": "Stacking game, 54 wooden blocks (3 missing)",
+      "gameInfo": {
+        "minPlayers": 1,
+        "maxPlayers": 8,
+        "releaseDate": {
+          "day": 1,
+          "month": 1,
+          "year": 1983,
+          "hour": 0,
+          "minutes": 0
+        },
+        "playingTime": 20,
+        "name": "Jenga"
+      },
+      "additionDate": {
+        "day": 30,
+        "month": 1,
+        "year": 2026,
+        "hour": 0,
+        "minutes": 0
+      },
+      "status": "Damaged",
+      "shelfLocation": "C-1",
+      "partsMissing": true,
+      "loanPeriodList": {
+        "loanPeriods": [
+          {
+            "begin": {
+              "day": 1,
+              "month": 2,
+              "year": 2026,
+              "hour": 12,
+              "minutes": 30
+            },
+            "end": {
+              "day": 8,
+              "month": 2,
+              "year": 2026,
+              "hour": 17,
+              "minutes": 45
+            }
+          },
+          {
+            "begin": {
+              "day": 13,
+              "month": 2,
+              "year": 2026,
+              "hour": 15,
+              "minutes": 15
+            },
+            "end": {
+              "day": 16,
+              "month": 2,
+              "year": 2026,
+              "hour": 17,
+              "minutes": 30
+            }
+          },
+          {
+            "begin": {
+              "day": 17,
+              "month": 2,
+              "year": 2026,
+              "hour": 11,
+              "minutes": 15
+            },
+            "end": {
+              "day": 25,
+              "month": 2,
+              "year": 2026,
+              "hour": 17,
+              "minutes": 30
             }
           }
         ]
@@ -151,59 +1223,211 @@
       "class-type": "OtherGame"
     },
     {
-      "noOfDice": 23,
+      "otherNotes": "Floor mat and spinner board",
       "gameInfo": {
-        "minPlayers": 1,
-        "maxPlayers": 10,
+        "minPlayers": 2,
+        "maxPlayers": 4,
         "releaseDate": {
-          "day": 30,
-          "month": 11,
-          "year": 2026,
+          "day": 1,
+          "month": 1,
+          "year": 1966,
           "hour": 0,
           "minutes": 0
         },
-        "playingTime": 32,
-        "name": "game4"
+        "playingTime": 10,
+        "name": "Twister"
       },
       "additionDate": {
-        "day": 12,
+        "day": 2,
+        "month": 3,
+        "year": 2026,
+        "hour": 0,
+        "minutes": 0
+      },
+      "status": "Available",
+      "shelfLocation": "C-2",
+      "partsMissing": false,
+      "loanPeriodList": {
+        "loanPeriods": [
+          {
+            "begin": {
+              "day": 3,
+              "month": 3,
+              "year": 2026,
+              "hour": 16,
+              "minutes": 30
+            },
+            "end": {
+              "day": 15,
+              "month": 3,
+              "year": 2026,
+              "hour": 12,
+              "minutes": 45
+            }
+          },
+          {
+            "begin": {
+              "day": 17,
+              "month": 3,
+              "year": 2026,
+              "hour": 17,
+              "minutes": 30
+            },
+            "end": {
+              "day": 26,
+              "month": 3,
+              "year": 2026,
+              "hour": 14,
+              "minutes": 30
+            }
+          }
+        ]
+      },
+      "class-type": "OtherGame"
+    },
+    {
+      "otherNotes": "Party word game, play in two teams",
+      "gameInfo": {
+        "minPlayers": 2,
+        "maxPlayers": 8,
+        "releaseDate": {
+          "day": 1,
+          "month": 8,
+          "year": 2015,
+          "hour": 0,
+          "minutes": 0
+        },
+        "playingTime": 15,
+        "name": "Codenames"
+      },
+      "additionDate": {
+        "day": 15,
+        "month": 5,
+        "year": 2026,
+        "hour": 0,
+        "minutes": 0
+      },
+      "status": "In Use",
+      "shelfLocation": "C-3",
+      "partsMissing": false,
+      "loanPeriodList": {
+        "loanPeriods": [
+          {
+            "begin": {
+              "day": 21,
+              "month": 5,
+              "year": 2026,
+              "hour": 11,
+              "minutes": 15
+            },
+            "end": {
+              "day": 26,
+              "month": 5,
+              "year": 2026,
+              "hour": 15,
+              "minutes": 45
+            }
+          },
+          {
+            "begin": {
+              "day": 30,
+              "month": 5,
+              "year": 2026,
+              "hour": 17,
+              "minutes": 15
+            },
+            "end": {
+              "day": 10,
+              "month": 6,
+              "year": 2026,
+              "hour": 16,
+              "minutes": 0
+            }
+          },
+          {
+            "begin": {
+              "day": 15,
+              "month": 6,
+              "year": 2026,
+              "hour": 14,
+              "minutes": 30
+            }
+          }
+        ]
+      },
+      "class-type": "OtherGame"
+    },
+    {
+      "otherNotes": "Storytelling game with illustrated cards",
+      "gameInfo": {
+        "minPlayers": 3,
+        "maxPlayers": 6,
+        "releaseDate": {
+          "day": 1,
+          "month": 1,
+          "year": 2008,
+          "hour": 0,
+          "minutes": 0
+        },
+        "playingTime": 30,
+        "name": "Dixit"
+      },
+      "additionDate": {
+        "day": 27,
+        "month": 8,
+        "year": 2026,
+        "hour": 0,
+        "minutes": 0
+      },
+      "status": "Available",
+      "shelfLocation": "C-4",
+      "partsMissing": false,
+      "loanPeriodList": {
+        "loanPeriods": [
+          {
+            "begin": {
+              "day": 30,
+              "month": 8,
+              "year": 2026,
+              "hour": 15,
+              "minutes": 45
+            },
+            "end": {
+              "day": 8,
+              "month": 9,
+              "year": 2026,
+              "hour": 15,
+              "minutes": 15
+            }
+          }
+        ]
+      },
+      "class-type": "OtherGame"
+    },
+    {
+      "otherNotes": "Drawing game, needs paper and pencils",
+      "gameInfo": {
+        "minPlayers": 3,
+        "maxPlayers": 16,
+        "releaseDate": {
+          "day": 1,
+          "month": 1,
+          "year": 1985,
+          "hour": 0,
+          "minutes": 0
+        },
+        "playingTime": 90,
+        "name": "Pictionary"
+      },
+      "additionDate": {
+        "day": 1,
         "month": 12,
         "year": 2026,
         "hour": 0,
         "minutes": 0
       },
       "status": "Available",
-      "shelfLocation": "A-0",
-      "partsMissing": false,
-      "loanPeriodList": {
-        "loanPeriods": []
-      },
-      "class-type": "BoardGame"
-    },
-    {
-      "otherNotes": "other game i guess",
-      "gameInfo": {
-        "minPlayers": 4,
-        "maxPlayers": 5,
-        "releaseDate": {
-          "day": 9,
-          "month": 12,
-          "year": 2026,
-          "hour": 0,
-          "minutes": 0
-        },
-        "playingTime": 432,
-        "name": "game5"
-      },
-      "additionDate": {
-        "day": 12,
-        "month": 12,
-        "year": 2026,
-        "hour": 0,
-        "minutes": 0
-      },
-      "status": "Damaged",
-      "shelfLocation": "Z-9",
+      "shelfLocation": "C-5",
       "partsMissing": false,
       "loanPeriodList": {
         "loanPeriods": []
